@@ -93,12 +93,12 @@
         <!-- ACTIVITY SPARKLINE (Dedicated Bottom Right) -->
         <g transform="translate(260, 130)">
              <text y="-5" class="text label" opacity="0.4">ACTIVITY_TREND</text>
-             <path d="M 0,97.2 L 295,97.6 L 310,70.0 L 325,98.8 L 340,99.6 L 355,100.0 L 370,96.8" class="sparkline" transform="translate(0, -10) scale(0.9)"/>
+             <path d="M 0,98.37837837837837 L 295,97.97297297297297 L 310,70.0 L 325,100.0 L 340,99.5945945945946 L 355,100.0 L 370,93.51351351351352" class="sparkline" transform="translate(0, -10) scale(0.9)"/>
         </g>
 
         <!-- FOOTER -->
         <rect y="175" width="400" height="25" fill="#161b22" opacity="0.6" />
-        <text x="20" y="191" class="text label" font-size="7">LAST_SCAN: 2026-12-05 23:42:47 UTC</text>
+        <text x="20" y="191" class="text label" font-size="7">LAST_SCAN: 2026-12-06 05:19:43 UTC</text>
         <text x="380" y="191" class="text label" font-size="7" text-anchor="end">KERNEL_VER: 2.2.1-FIX</text>
 
     </svg>
